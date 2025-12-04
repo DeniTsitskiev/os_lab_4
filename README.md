@@ -1,14 +1,17 @@
 Лабораторная работа 4
 Тема: "Динамические библиотеки"
 
-Запуск и компиляция test1_static.c :
-gcc -shared -fPIC -o libsinintegral.so sin_integral.c -lm
+# Сборка первой библиотеки
+gcc -shared -fPIC -o libmlb1.so mlb1.c -lm
 
-gcc -o test1_static test1_static.c -L. -lsinintegral -lm
-export LD_LIBRARY_PATH=.  # Чтобы система нашла библиотеку
+# Сборка второй библиотеки
+gcc -shared -fPIC -o libmlb2.so mlb2.c -lm
 
+# Компиляция программы с ПЕРВОЙ библиотекой
+gcc -o main1 main1.c -L. -lmlb1 -lm -Wl,-rpath,.
 
+# Компиляция программы со ВТОРОЙ библиотекой
+gcc -o main1 main1.c -L. -lmlb2 -lm -Wl,-rpath,.
 
-gcc -shared -fPIC -o primecounter.so prime_counter.c -lm
-
-gcc -o test2_dinamic test2_dinamic.c -ldl
+# Компиляция второго способа
+gcc -o main2 main2.c -ldl
