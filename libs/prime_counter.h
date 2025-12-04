@@ -3,6 +3,6 @@
 
 
 
-int PrimeCountNaive(int A, int B);      // Наивный алгоритм
+int PrimeCount(int A, int B);      // Наивный алгоритм
 
 #endif
