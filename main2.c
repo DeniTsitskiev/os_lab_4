@@ -80,7 +80,7 @@ int main() {
                 current_library = 2;
                 printf("Переключились на библиотеку 2 (Метод трапеций + Решето Эратосфена)\n");
             } else {
-                library_handle = dlopen("./mlb1.so", RTLD_LAZY);
+                library_handle = dlopen("./libmlb1.so", RTLD_LAZY);
                 if (!library_handle) {
                     fprintf(stderr, "Ошибка загрузки библиотеки libmlb1.so: %s\n", dlerror());
                     // Пытаемся вернуться ко второй библиотеке

@@ -14,4 +14,4 @@ gcc -o main1 main1.c -L. -lmlb1 -lm -Wl,-rpath,.
 gcc -o main1 main1.c -L. -lmlb2 -lm -Wl,-rpath,.
 
 # Компиляция второго способа
-gcc -o main2 main2.c -ldl
+gcc -o main2 main2.c
